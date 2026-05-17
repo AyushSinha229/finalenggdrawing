@@ -1,0 +1,307 @@
+# Engineering Drawing Accuracy Checker
+
+An AI-assisted Engineering Drawing Validation System built using Flask, OpenCV, and Computer Vision techniques.
+
+This project compares a student’s engineering drawing with a reference drawing and evaluates structural similarity, alignment, and drawing accuracy.
+
+---
+
+# Features
+
+- Secure Login System
+- Teacher & Student Roles
+- Upload Reference Drawing
+- Upload Student Drawing
+- Image Preprocessing
+- Smart Paper Detection
+- Perspective Correction
+- Auto Deskewing
+- Structural Similarity Analysis
+- Engineering Accuracy Scoring
+- Interactive Dashboard UI
+- Modern Glassmorphism UI
+
+---
+
+# Tech Stack
+
+## Frontend
+- HTML
+- CSS
+- JavaScript
+
+## Backend
+- Python
+- Flask
+
+## Computer Vision
+- OpenCV
+- NumPy
+- scikit-image
+
+---
+
+# Project Structure
+
+```txt
+project/
+│
+├── app.py
+├── requirements.txt
+├── render.yaml
+├── users.json
+├── .gitignore
+│
+├── uploads/
+│
+├── static/
+│   └── results/
+```
+
+---
+
+# Requirements
+
+Install:
+
+- Python 3.10+
+- Git
+- VS Code (Recommended)
+
+---
+
+# Setup and Run Locally
+
+## 1. Clone Repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd project
+```
+
+---
+
+## 2. Open Project in VS Code
+
+```bash
+code .
+```
+
+---
+
+## 3. Create Virtual Environment
+
+### Windows
+
+```powershell
+python -m venv .venv
+```
+
+---
+
+## 4. Activate Virtual Environment
+
+### PowerShell
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+If PowerShell blocks execution:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+Then activate again:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+If successful, terminal will show:
+
+```txt
+(.venv)
+```
+
+---
+
+## 5. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Wait until installation completes successfully.
+
+---
+
+# Commands Used to Run the Project
+
+## Create Virtual Environment
+
+```powershell
+python -m venv .venv
+```
+
+## Activate Virtual Environment
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+## Install Requirements
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run Flask Application
+
+```bash
+python app.py
+```
+
+---
+
+## Expected Output
+
+After running:
+
+```bash
+python app.py
+```
+
+You should see:
+
+```txt
+Running on http://127.0.0.1:5000
+```
+
+---
+
+## Open in Browser
+
+```txt
+http://127.0.0.1:5000
+```
+
+---
+
+# Demo Login Credentials
+
+## Teacher
+
+```txt
+Username: teacher1
+Password: teacher123
+```
+
+## Student
+
+```txt
+Username: student1
+Password: student123
+```
+
+---
+
+# How to Use
+
+1. Login using demo credentials
+2. Upload Reference Drawing
+3. Upload Student Drawing
+4. Click:
+
+```txt
+RUN VALIDATION
+```
+
+5. System will generate:
+   - Accuracy Score
+   - Edge Similarity
+   - Line Match
+   - Alignment Analysis
+   - Structural Feedback
+
+---
+
+# Deployment on Render
+
+## Push Project to GitHub
+
+```bash
+git init
+git add .
+git commit -m "initial commit"
+git branch -M main
+git remote add origin YOUR_REPO_URL
+git push -u origin main
+```
+
+---
+
+## Deploy
+
+1. Open Render Dashboard
+2. Create New Web Service
+3. Connect GitHub Repository
+4. Deploy
+
+---
+
+# Current Computer Vision Pipeline
+
+The system currently performs:
+
+- Paper Detection
+- Perspective Transformation
+- Image Deskewing
+- Adaptive Thresholding
+- Edge Detection
+- Structural Similarity Index (SSIM)
+
+---
+
+# Known Limitations
+
+Current scoring mainly depends on SSIM.
+
+Best results are achieved when:
+
+- Images are clear
+- Drawings are aligned
+- Same scale is maintained
+- White paper background is used
+
+The system is not fully robust against:
+
+- Heavy rotation
+- Extreme perspective distortion
+- Noisy backgrounds
+- Different scales
+
+---
+
+# Future Improvements
+
+- Real Line Detection using Hough Transform
+- Shape Matching
+- Angle Accuracy Detection
+- OCR-based Text Validation
+- AI-assisted Geometry Analysis
+- PDF Upload Support
+- Multi-sheet Evaluation
+
+---
+
+# Author
+
+Ayush Sinha
+
+---
+
+# License
+
+This project is for educational and academic purposes.
