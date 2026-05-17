@@ -17,6 +17,9 @@ import json
 from PIL import Image
 from io import BytesIO
 from skimage.metrics import structural_similarity as ssim
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # ====================================
 # FLASK CONFIG
